@@ -1,0 +1,6 @@
+services:
+  chatapp:
+    image: ${DOCKER_REGISTRY-}chatapp
+    build:
+      context: .
+      dockerfile: ChatApp/Dockerfile

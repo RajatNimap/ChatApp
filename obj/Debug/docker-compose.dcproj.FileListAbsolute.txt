@@ -1,0 +1,15 @@
+C:\Users\Nimap\Desktop\WebApiCore\ChatApp\bin\Debug\ChatApp.deps.json
+C:\Users\Nimap\Desktop\WebApiCore\ChatApp\bin\Debug\ChatApp.runtimeconfig.json
+C:\Users\Nimap\Desktop\WebApiCore\ChatApp\bin\Debug\appsettings.Development.json
+C:\Users\Nimap\Desktop\WebApiCore\ChatApp\bin\Debug\appsettings.json
+C:\Users\Nimap\Desktop\WebApiCore\ChatApp\bin\Debug\ChatApp.staticwebassets.endpoints.json
+C:\Users\Nimap\Desktop\WebApiCore\ChatApp\bin\Debug\ChatApp.exe
+C:\Users\Nimap\Desktop\WebApiCore\ChatApp\bin\Debug\ChatApp.dll
+C:\Users\Nimap\Desktop\WebApiCore\ChatApp\bin\Debug\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Nimap\Desktop\WebApiCore\ChatApp\bin\Debug\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Nimap\Desktop\WebApiCore\ChatApp\bin\Debug\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Nimap\Desktop\WebApiCore\ChatApp\bin\Debug\Microsoft.OpenApi.dll
+C:\Users\Nimap\Desktop\WebApiCore\ChatApp\bin\Debug\ChatApp.pdb
+C:\Users\Nimap\Desktop\WebApiCore\ChatApp\obj\Debug\docker-compose.dcproj.AssemblyReference.cache
+C:\Users\Nimap\Desktop\WebApiCore\ChatApp\obj\Debug\docker-compose.dcproj.CoreCompileInputs.cache
+C:\Users\Nimap\Desktop\WebApiCore\ChatApp\obj\Debug\docker-c.35A3FFBA.Up2Date
